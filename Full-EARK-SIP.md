@@ -9,26 +9,22 @@
 
     // 1.2) add descriptive metadata (SIP level)
     IPDescriptiveMetadata metadataDescriptiveDC = new IPDescriptiveMetadata(
-      new IPFile(Paths.get("src/main/resources/webinar/metadata_descriptive_dc.xml"))
-         .setRenameTo("DC.xml"),
+      new IPFile(Paths.get("src/main/resources/webinar/metadata_descriptive_dc.xml")).setRenameTo("DC.xml"),
       new MetadataType(MetadataType.MetadataTypeEnum.DC), null);
     sip.addDescriptiveMetadata(metadataDescriptiveDC);
 
     IPDescriptiveMetadata metadataDescriptiveEAD = new IPDescriptiveMetadata(
-      new IPFile(Paths.get("src/main/resources/webinar/metadata_descriptive_ead.xml"))
-        .setRenameTo("EAD.xml"),
+      new IPFile(Paths.get("src/main/resources/webinar/metadata_descriptive_ead.xml")).setRenameTo("EAD.xml"),
       new MetadataType(MetadataType.MetadataTypeEnum.EAD), null);
     sip.addDescriptiveMetadata(metadataDescriptiveEAD);
 
     // 1.3) add preservation metadata (SIP level)
     IPMetadata metadataPreservation = new IPMetadata(
-      new IPFile(Paths.get("src/main/resources/webinar/metadata_preservation_premis.xml"))
-       .setRenameTo("PREMIS1.xml"));
+      new IPFile(Paths.get("src/main/resources/webinar/metadata_preservation_premis.xml")).setRenameTo("PREMIS1.xml"));
     sip.addPreservationMetadata(metadataPreservation);
 
     IPMetadata metadataPreservation2 = new IPMetadata(
-      new IPFile(Paths.get("src/main/resources/webinar/metadata_preservation_premis.xml"))
-        .setRenameTo("PREMIS2.xml"));
+      new IPFile(Paths.get("src/main/resources/webinar/metadata_preservation_premis.xml")).setRenameTo("PREMIS2.xml"));
     sip.addPreservationMetadata(metadataPreservation2);
 
     // 1.4) add other metadata (SIP level)
