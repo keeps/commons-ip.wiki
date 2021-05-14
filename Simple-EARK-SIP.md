@@ -45,6 +45,7 @@
     IPFile representationFile = new IPFile(Paths.get("src/main/resources/webinar/documentation.pdf"));
     representation1.addFile(representationFile);
 
+    // Final Step - Build
     Path build = sip.build(webinarFolder);
 
     return build.toAbsolutePath().toString();
