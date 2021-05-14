@@ -82,6 +82,5 @@
     // Final Step - Build
     Path build = sip.build(webinarFolder);
 
-    return build.toAbsolutePath().toString();
 
 ```
