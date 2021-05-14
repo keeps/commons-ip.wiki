@@ -1,5 +1,5 @@
 ```java
-    // Create a simple SIP
+
     // 1) instantiate E-ARK SIP object
     SIP sip = new EARKSIP("Simple-EARK-SIP");
     sip.addCreatorSoftwareAgent("RODA Commons IP", "2.0.0");
@@ -47,7 +47,5 @@
 
     // Final Step - Build
     Path build = sip.build(webinarFolder);
-
-    return build.toAbsolutePath().toString();
 
 ```
