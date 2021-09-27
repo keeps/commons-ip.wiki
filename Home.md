@@ -50,7 +50,3 @@ Examples:
 * [Double representation EARK-SIP](https://github.com/keeps/commons-ip/wiki/Double-representation-EARK-SIP)
 * [Multiple representation with multple files EARK-SIP](https://github.com/keeps/commons-ip/wiki/Multitple-representation-with-multiple-files-EARK-SIP)
 * [Full EARK-SIP](https://github.com/keeps/commons-ip/wiki/Full-EARK-SIP)
-
-# Commons-ip Validator
-
-* [Run Validator](https://github.com/keeps/commons-ip/wiki/Commons-ip-Validator)
